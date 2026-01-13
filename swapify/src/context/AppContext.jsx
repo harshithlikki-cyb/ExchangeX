@@ -22,7 +22,7 @@ export const AppProvider = ({ children }) => {
   // Get filtered products based on location
   const getFilteredProducts = () => {
     if (locationFilter === 'All') return products;
-    return products.filter(p => p.location.includes(locationFilter));
+    return products.filter(p => p.location && p.location.includes(locationFilter));
   };
 
   // Get available products
